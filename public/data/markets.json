@@ -1,12 +1,12 @@
 {
   "sample": false,
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "sourceNote": "Banco Central de la República Dominicana (BCRD). Serie mensual de la tasa de cambio publicada por la DGII con datos del BCRD.",
   "fx": {
     "pair": "USD/DOP",
-    "buy": 61.2851,
-    "sell": 61.7282,
-    "date": "2026-12-03"
+    "buy": 61.2974,
+    "sell": 61.8671,
+    "date": "2026-12-04"
   },
   "policy": {
     "tpm": 5.5,
@@ -16,8 +16,8 @@
     "repo": 6.0,
     "overnight": 4.75,
     "inflationTarget": "4.0% ± 1.0%",
-    "inflationYoY": 5.14,
-    "inflationDate": "oct 2026",
+    "inflationYoY": 4.91,
+    "inflationDate": "nov 2026",
     "nextMeeting": "2026-11-30",
     "nextMeetingLabel": "Finales de nov 2026",
     "nextMeetingNote": "Fecha estimada · informe a miembros en 24 h"
