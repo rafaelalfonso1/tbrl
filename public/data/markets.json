@@ -1,12 +1,12 @@
 {
   "sample": false,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "sourceNote": "Banco Central de la República Dominicana (BCRD). Serie mensual de la tasa de cambio publicada por la DGII con datos del BCRD.",
   "fx": {
     "pair": "USD/DOP",
-    "buy": 61.2974,
-    "sell": 61.8671,
-    "date": "2026-12-04"
+    "buy": 61.5136,
+    "sell": 61.9144,
+    "date": "2026-12-07"
   },
   "policy": {
     "tpm": 5.5,
