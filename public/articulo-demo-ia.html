@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es-DO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tu demo de IA funcionó. ¿Y ahora qué? — The Business Research Lab</title>
+  <meta name="description" content="Un marco práctico para llevar la IA empresarial del piloto a producción. Artículo de investigación de Rafael A. Peña Pelletier, de lectura libre en español e inglés.">
+  <meta name="theme-color" content="#2C4856">
+  <link rel="canonical" href="https://thebusinessresearchlab.com/articulo-demo-ia.html">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_DO">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:site_name" content="The Business Research Lab">
+  <meta property="og:title" content="Tu demo de IA funcionó. ¿Y ahora qué?">
+  <meta property="og:description" content="Un marco práctico para llevar la IA empresarial del piloto a producción. Lectura libre en español e inglés.">
+  <meta property="og:image" content="https://thebusinessresearchlab.com/assets/img/og-image.png">
+  <meta property="article:author" content="Rafael A. Peña Pelletier">
+  <meta property="article:published_time" content="2026-12-10">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="is-reader">
+<a class="skip-link" href="#main">Saltar al contenido</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="The Business Research Lab — inicio">
+      <img src="assets/img/logo-symbol.svg" alt="" width="30" height="38">
+      <span class="brand-text"><small>THE BUSINESS</small><strong>RESEARCH</strong><strong>LAB</strong></span>
+    </a>
+    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav"><span></span></button>
+    <nav class="nav" id="site-nav" aria-label="Principal">
+      <a href="index.html#servicios">Servicios</a>
+      <a href="investigacion.html" aria-current="page">Investigación</a>
+      <a href="mercados.html">Inteligencia de mercado</a>
+      <a href="datos.html">Datos</a>
+      <a href="index.html#membresias">Membresías</a>
+      <a href="index.html#nosotros">Nosotros</a>
+      <a class="btn btn--primary btn--sm" href="index.html#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="page-hero reader-hero" data-lines>
+  <div class="wrap">
+    <a class="reader-back" href="investigacion.html">← Biblioteca de investigación</a>
+    <div class="lang-switch" role="group" aria-label="Idioma / Language" data-lang-switch>
+      <button type="button" data-lang="es" aria-pressed="true">Español</button>
+      <button type="button" data-lang="en" aria-pressed="false">English</button>
+    </div>
+    <div data-lang-pane="es">
+      <span class="eyebrow">Artículo de investigación · Lectura libre</span>
+      <h1>Tu demo de IA funcionó. ¿Y ahora qué?</h1>
+      <p class="lead">Un marco práctico para llevar la IA empresarial del piloto a producción</p>
+      <p class="reader-byline">Rafael A. Peña Pelletier, BEc, PGDAST · Diciembre de 2026 · 8 páginas</p>
+    </div>
+    <div data-lang-pane="en" lang="en" hidden>
+      <span class="eyebrow">Research paper · Free to read</span>
+      <h1>Your AI Demo Worked. Now What?</h1>
+      <p class="lead">A Practical Framework for Moving Enterprise AI from Pilot to Production</p>
+      <p class="reader-byline">Rafael A. Peña Pelletier, BEc, PGDAST · December 2026 · 8 pages</p>
+    </div>
+  </div>
+</section>
+
+<section class="section reader-section">
+  <div class="wrap">
+    <p class="print-block">Este artículo está disponible solo para lectura en línea en thebusinessresearchlab.com. / This paper is available to read online only at thebusinessresearchlab.com.</p>
+
+    <!-- ===================== ESPAÑOL ===================== -->
+    <article class="paper" data-lang-pane="es" lang="es">
+      <div class="paper__abstract">
+        <p><strong>Resumen.</strong> Muchas organizaciones realizan demostraciones exitosas de inteligencia artificial (IA), pero les cuesta llevarlas al uso diario. Este artículo revisa la evidencia reciente sobre esa brecha y propone un marco de cinco partes para cerrarla: elegir el tipo de IA más sencillo que sirva, planificar las respuestas incorrectas, mantener al día la memoria del sistema, entender qué componentes se están comprando y plantear las preguntas difíciles antes de la demostración. En un informe de Deloitte de 2026, solo el 25% de los encuestados había llevado a producción el 40% o más de sus pilotos de IA [1]. El artículo concluye que buena parte del trabajo necesario para cerrar la brecha puede comenzar antes de la demostración, y ofrece seis preguntas que los líderes deben responder antes de aprobar un proyecto.</p>
+        <p class="paper__kw"><strong>Palabras clave:</strong> IA empresarial; IA agéntica; generación aumentada por recuperación; alucinación; gobernanza de la IA</p>
+      </div>
+
+      <h2>1. Introducción</h2>
+      <p>Los proyectos de IA suelen lucir mejor el día de la demostración. Las preguntas están escogidas a mano, los datos están limpios y a menudo no está claro quién responde cuando el sistema se equivoca. El piloto que viene después deja al descubierto esas brechas.</p>
+      <p>Deloitte encuestó a 3,235 líderes de negocio y de TI y encontró que solo el 25% había llevado a producción el 40% o más de sus pilotos de IA. Cerca de tres cuartas partes de las empresas planean implementar agentes de IA en un plazo de dos años, pero solo el 21% de ellas reporta un modelo maduro para gobernarlos [1]. La figura 1 compara esos planes con la preparación actual.</p>
+      <figure class="paper__fig">
+        <img src="assets/img/articulos/demo-ia/fig1-es.webp" width="1400" height="1044" loading="lazy" alt="Gráfico de barras: cerca de 75% planea implementar IA agéntica en dos años; 30% está rediseñando procesos clave en torno a la IA; 25% llevó 40% o más de sus pilotos a producción; 21% tiene un modelo maduro para gobernar agentes.">
+        <figcaption><strong>Figura 1.</strong> Planes de IA agéntica comparados con indicadores de preparación. Datos de Deloitte [1].</figcaption>
+      </figure>
+      <p>Gartner pronostica que más del 40% de los proyectos de IA agéntica serán cancelados antes de que termine 2027, y señala como causas el aumento de los costos, un valor de negocio poco claro y controles de riesgo insuficientes [2]. Las tres cosas pueden atenderse antes de una demostración.</p>
+      <p>Este artículo es una revisión desde la práctica. Se basa en encuestas, pronósticos y pruebas publicadas, y el marco que propone es del autor. Como ejemplo a lo largo del texto se usa una clínica hipotética que pierde ingresos por citas a las que los pacientes no asisten.</p>
+
+      <h2>2. Elegir el tipo de IA</h2>
+      <p>Cuatro tipos de IA podrían ayudar a la clínica:</p>
+      <ul class="paper__list">
+        <li><strong>Modelo predictivo.</strong> Aprende de las visitas pasadas y estima qué pacientes probablemente faltarán a la próxima. Una persona decide qué hacer al respecto.</li>
+        <li><strong>Asistente RAG.</strong> La generación aumentada por recuperación (RAG, por sus siglas en inglés) busca información en los documentos propios de la organización antes de responder.</li>
+        <li><strong>Agente de IA.</strong> Usa herramientas para completar tareas, como reprogramar una cita.</li>
+        <li><strong>RAG agéntico.</strong> Combina los dos anteriores: decide qué buscar, actúa según lo que encuentra y verifica el resultado.</li>
+      </ul>
+      <p>La figura 2 ubica los cuatro tipos en dos dimensiones: cuánto actúa cada uno por su cuenta y cuánto depende de documentos actualizados.</p>
+      <figure class="paper__fig">
+        <img src="assets/img/articulos/demo-ia/fig2-es.webp" width="1400" height="1389" loading="lazy" alt="Matriz de cuatro cuadrantes: asistente RAG, RAG agéntico, modelo predictivo y agente de IA, según cuánto actúan por su cuenta y cuánto usan documentos actuales.">
+        <figcaption><strong>Figura 2.</strong> Cuatro tipos de IA según su autonomía y su uso de documentos actuales. Mapa conceptual del autor.</figcaption>
+      </figure>
+      <p>Más autonomía implica más riesgo. Cuando una predicción falla, una persona ve un número incorrecto. Cuando un agente falla, un paciente puede perder su cita. Si llamar a los pacientes de mayor riesgo resuelve la mayor parte del problema, el modelo predictivo es suficiente.</p>
+
+      <h2>3. Gestionar las respuestas incorrectas</h2>
+      <p>Dar a un sistema de IA acceso a documentos reduce las respuestas inventadas, conocidas como alucinaciones, pero no las elimina. Magesh et al. evaluaron herramientas de investigación jurídica basadas en RAG, después de que algunos proveedores afirmaran que sus productos evitaban las alucinaciones. Las herramientas aun así alucinaron entre el 17% y el 33% de las veces [3].</p>
+      <p>Ninguna técnica por sí sola elimina este riesgo. La figura 3 organiza varias técnicas en cuatro filtros, cada uno con una respuesta planificada para cuando una respuesta no lo supera.</p>
+      <figure class="paper__fig">
+        <img src="assets/img/articulos/demo-ia/fig3-es.webp" width="1400" height="1482" loading="lazy" alt="Diagrama de cuatro filtros: entender la pregunta, encontrar la evidencia correcta, apegarse a ella y resistir una segunda revisión, cada uno con su respuesta si falla.">
+        <figcaption><strong>Figura 3.</strong> Cuatro filtros antes de liberar una respuesta, con la acción a tomar cuando un filtro falla. Diagrama conceptual del autor.</figcaption>
+      </figure>
+      <p>Los tres primeros filtros suelen costar poco. Conviene reservar el cuarto para las respuestas en las que un error sale caro, porque cada revisión adicional agrega tiempo y costo.</p>
+      <p>Los puntajes de confianza también exigen cautela. Un modelo que reporta 95% de confianza puede no acertar el 95% de las veces. El puntaje debe probarse con casos de respuesta conocida antes de fijar un umbral.</p>
+
+      <h2>4. Mantener la memoria al día</h2>
+      <p>Algunas respuestas incorrectas alguna vez fueron correctas. Una aseguradora cambia una regla o se reemplaza una lista de precios, y el sistema sigue repitiendo la versión anterior.</p>
+      <p>La memoria ordinaria de la IA guarda una afirmación y la repite cuando se le pide. La memoria que se autocorrige también guarda de dónde salió la afirmación y qué versión de la fuente se usó. Cuando la fuente cambia, la afirmación queda marcada hasta que se verifica de nuevo. Detectar el cambio solo requiere comparar versiones, sin intervención de ningún modelo de IA [4].</p>
+      <p>LangChain probó este enfoque en una wiki sobre código de software escrita por IA. Las afirmaciones desactualizadas bajaron de 3.5% a 0.5%, y las alucinadas de 0.7% a cero (figura 4) [4].</p>
+      <figure class="paper__fig">
+        <img src="assets/img/articulos/demo-ia/fig4-es.webp" width="1400" height="1212" loading="lazy" alt="Gráfico de barras: con memoria ordinaria, 3.5% desactualizadas, 2.9% no verificadas y 0.7% alucinadas; con memoria ligada a evidencia, 0.5%, 1.7% y 0%.">
+        <figcaption><strong>Figura 4.</strong> Afirmaciones sin respaldo en el código fuente, con y sin memoria ligada a evidencia. Datos de LangChain [4].</figcaption>
+      </figure>
+      <p>Estos resultados son prometedores, pero no concluyentes. LangChain probó su propio producto, y el código de software es un caso favorable porque cada cambio queda registrado. La mayoría de las políticas de una empresa no se rastrean con tanto detalle. Un primer paso razonable es asignar a cada política un responsable, una ubicación y una fecha de versión.</p>
+
+      <h2>5. Evaluar los componentes de un agente</h2>
+      <p>Un agente funcional depende de seis componentes, además de una persona que aprueba los pasos riesgosos. La figura 5 sigue un mensaje de texto de un paciente a través de todos ellos.</p>
+      <figure class="paper__fig">
+        <img src="assets/img/articulos/demo-ia/fig5-es.webp" width="1400" height="1299" loading="lazy" alt="Diagrama: el mensaje 'No puedo ir el jueves' pasa por framework, memoria, modelo, protocolo, aprobación humana y herramientas, con la observabilidad registrando cada paso.">
+        <figcaption><strong>Figura 5.</strong> Un mensaje de un paciente a su paso por seis componentes y un paso de aprobación humana. Ejemplo ilustrativo.</figcaption>
+      </figure>
+      <p>Un proveedor puede suministrar un componente o los seis. La tabla 1 incluye una pregunta que ayuda al comprador a averiguar cuáles.</p>
+      <div class="paper__table">
+        <table>
+          <caption><strong>Tabla 1.</strong> Preguntas para los proveedores, por componente</caption>
+          <thead><tr><th>Componente</th><th>Pregunta para el proveedor</th><th>Herramientas de ejemplo</th></tr></thead>
+          <tbody>
+            <tr><td>Framework</td><td>¿Qué pasa si un paso falla a mitad de camino?</td><td>LangGraph, CrewAI</td></tr>
+            <tr><td>Modelo</td><td>¿Podemos cambiar de modelo sin reconstruir?</td><td>OpenAI, Anthropic, Google Gemini</td></tr>
+            <tr><td>Memoria</td><td>¿Cómo se eliminan los datos desactualizados?</td><td>Pinecone, Qdrant</td></tr>
+            <tr><td>Protocolo</td><td>¿Soportan estándares abiertos?</td><td>MCP, A2A</td></tr>
+            <tr><td>Herramientas</td><td>¿Qué acciones requieren la aprobación de una persona?</td><td>Composio, E2B</td></tr>
+            <tr><td>Observabilidad</td><td>¿Podemos reproducir cualquier decisión paso a paso?</td><td>LangSmith, Langfuse</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>6. Preguntas para antes de la demostración</h2>
+      <p>Las inquietudes de seguridad, legales, de costo y de capacitación suelen aparecer después de la demostración, cuando cambiar de rumbo sale caro. La figura 6 muestra cuánto antes podría plantearse cada una.</p>
+      <figure class="paper__fig">
+        <img src="assets/img/articulos/demo-ia/fig6-es.webp" width="1400" height="1346" loading="lazy" alt="Línea de tiempo: seis preguntas que suelen surgir en el piloto o el mes 9 y que podrían plantearse en la etapa de idea o de desarrollo.">
+        <figcaption><strong>Figura 6.</strong> Cuándo suelen surgir seis preguntas y cuándo podrían plantearse. Visión del autor; no son datos de encuesta.</figcaption>
+      </figure>
+      <p>Antes de aprobar un proyecto de IA, los líderes deberían obtener respuestas por escrito a seis preguntas:</p>
+      <ol class="paper__list paper__list--num">
+        <li>¿Qué indicador del negocio debería cambiar, y cuál es su valor hoy?</li>
+        <li>¿Quién es dueño del proyecto el día después de la demostración?</li>
+        <li>¿A dónde van los datos de la organización, y quién responde si la IA se equivoca?</li>
+        <li>¿Se probó el sistema con archivos reales, incluidos los desordenados?</li>
+        <li>¿Cuánto cuesta una transacción completa?</li>
+        <li>¿El trabajo diario de quién va a cambiar, y quién le va a capacitar?</li>
+      </ol>
+      <p>Si faltan dos o más respuestas, la demostración debería posponerse hasta completarlas.</p>
+
+      <h2>7. Limitaciones</h2>
+      <p>La evidencia revisada aquí tiene límites. La encuesta de Deloitte se realizó en agosto y septiembre de 2025 y se basa en respuestas autorreportadas. La cifra de Gartner es un pronóstico. Las tasas de alucinación provienen de herramientas de investigación jurídica evaluadas en 2024 y pueden no aplicarse a otros campos ni a sistemas más recientes. Los resultados sobre memoria vienen de un proveedor y, hasta donde sabe el autor, no han sido replicados de forma independiente. El marco en sí no ha sido probado empíricamente.</p>
+
+      <h2>8. Conclusión</h2>
+      <p>Las fuentes revisadas vinculan los proyectos de IA estancados con el costo, el valor de negocio, los controles de riesgo y la gobernanza, y una organización puede trabajar en los cuatro antes de construir nada. El marco pide a los líderes elegir la IA más sencilla que sirva, decidir de antemano cómo se manejarán los errores, mantener la información al día, saber qué están comprando y resolver temprano las seis preguntas. Un siguiente paso útil sería comprobar si los proyectos que responden primero esas preguntas llegan a producción con más frecuencia.</p>
+
+      <h3>Agradecimientos</h3>
+      <p>Algunas ideas de este artículo surgieron a partir de infografías públicas de Sivasankar Natarajan, Antrixsh Gupta y otros. Todas las figuras son originales.</p>
+
+      <h3>Referencias</h3>
+      <ol class="paper__refs">
+        <li>Deloitte. (2026). <em>The state of AI in the enterprise: The untapped edge</em> [Comunicado de prensa]. <a href="https://www.deloitte.com/us/en/about/press-room/state-of-ai-report-2026.html" target="_blank" rel="noopener">deloitte.com</a></li>
+        <li>Gartner. (2025, 25 de junio). <em>Gartner predicts over 40% of agentic AI projects will be canceled by end of 2027</em> [Comunicado de prensa]. <a href="https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027" target="_blank" rel="noopener">gartner.com</a></li>
+        <li>Magesh, V., Surani, F., Dahl, M., Suzgun, M., Manning, C. D. y Ho, D. E. (2025). Hallucination-free? Assessing the reliability of leading AI legal research tools. <em>Journal of Empirical Legal Studies, 22</em>, 216. <a href="https://arxiv.org/abs/2405.20362" target="_blank" rel="noopener">arxiv.org/abs/2405.20362</a></li>
+        <li>Francis, C. (2026, 25 de agosto). <em>Building self-correcting memory in OpenWiki</em>. LangChain. <a href="https://www.langchain.com/blog/self-correcting-memory-openwiki" target="_blank" rel="noopener">langchain.com</a></li>
+      </ol>
+    </article>
+
+    <!-- ===================== ENGLISH ===================== -->
+    <article class="paper" data-lang-pane="en" lang="en" hidden>
+      <div class="paper__abstract">
+        <p><strong>Abstract.</strong> Many organizations run successful artificial intelligence (AI) demonstrations but struggle to bring them into everyday use. This paper reviews recent evidence on that gap and proposes a five-part framework for closing it: choose the simplest suitable type of AI, plan for wrong answers, keep the system’s memory current, understand which components are being purchased, and raise the difficult questions before the demonstration. In a 2026 Deloitte report, only 25% of respondents had moved 40% or more of their AI pilots into production [1]. The paper concludes that much of the work needed to close the gap can begin before a demonstration takes place, and it offers six questions for leaders to answer before they approve a project.</p>
+        <p class="paper__kw"><strong>Keywords:</strong> enterprise AI; agentic AI; retrieval-augmented generation; hallucination; AI governance</p>
+      </div>
+
+      <h2>1. Introduction</h2>
+      <p>AI projects tend to look their best on the day of the demonstration. The questions are hand-picked, the data is clean, and it is often unclear who is responsible when the system gets something wrong. The pilot that follows exposes these gaps.</p>
+      <p>Deloitte surveyed 3,235 business and IT leaders and found that only 25% had moved 40% or more of their AI pilots into production. Close to three-quarters of companies plan to deploy AI agents within two years, but only 21% of those report a mature model for governing them [1]. Figure 1 compares these plans with current readiness.</p>
+      <figure class="paper__fig">
+        <img src="assets/img/articulos/demo-ia/fig1-en.webp" width="1400" height="1066" loading="lazy" alt="Bar chart: about 75% plan to deploy agentic AI within two years; 30% are redesigning key processes around AI; 25% have moved 40% or more of their AI pilots into production; 21% have a mature way to govern agents.">
+        <figcaption><strong>Figure 1.</strong> Plans for agentic AI compared with measures of readiness. Data from Deloitte [1].</figcaption>
+      </figure>
+      <p>Gartner predicts that more than 40% of agentic AI projects will be canceled by the end of 2027, and cites rising costs, unclear business value and inadequate risk controls [2]. All three can be addressed before a demonstration.</p>
+      <p>This paper is a practitioner review. It draws on published surveys, forecasts and tests, and the framework it proposes is the author’s own. A hypothetical clinic that loses revenue to missed appointments serves as a running example.</p>
+
+      <h2>2. Choosing the Type of AI</h2>
+      <p>Four types of AI could help the clinic:</p>
+      <ul class="paper__list">
+        <li><strong>Predictive model.</strong> It learns from past visits and estimates which patients are likely to miss the next one. A person decides what to do about it.</li>
+        <li><strong>RAG assistant.</strong> Retrieval-augmented generation (RAG) looks up information in the organization’s own documents before it answers.</li>
+        <li><strong>AI agent.</strong> It uses tools to complete tasks, such as rebooking a visit.</li>
+        <li><strong>Agentic RAG.</strong> It combines the previous two: it decides what to look up, acts on what it finds and checks the result.</li>
+      </ul>
+      <p>Figure 2 places the four types along two dimensions: how far each one acts on its own, and how far it relies on current documents.</p>
+      <figure class="paper__fig">
+        <img src="assets/img/articulos/demo-ia/fig2-en.webp" width="1400" height="1400" loading="lazy" alt="Four-quadrant map: RAG assistant, agentic RAG, predictive model and AI agent, by how far each acts on its own and how far it uses current documents.">
+        <figcaption><strong>Figure 2.</strong> Four types of AI by autonomy and use of current documents. Author’s conceptual map.</figcaption>
+      </figure>
+      <p>Greater autonomy brings greater risk. When a prediction is wrong, a person sees an incorrect number. When an agent is wrong, a patient can lose an appointment. If calling the highest-risk patients solves most of the problem, the predictive model is sufficient.</p>
+
+      <h2>3. Managing Wrong Answers</h2>
+      <p>Giving an AI system access to documents reduces invented answers, known as hallucinations, but does not eliminate them. Magesh et al. tested legal research tools built on RAG, after some vendors had claimed that their products avoided hallucinations. The tools still hallucinated between 17% and 33% of the time [3].</p>
+      <p>No single technique removes this risk. Figure 3 arranges several techniques into four gates, each with a planned response when an answer fails.</p>
+      <figure class="paper__fig">
+        <img src="assets/img/articulos/demo-ia/fig3-en.webp" width="1400" height="1400" loading="lazy" alt="Diagram of four gates: understand the question, find the right evidence, stick to it, and survive a second look, each with a fallback if it fails.">
+        <figcaption><strong>Figure 3.</strong> Four gates before an answer is released, with the response when a gate fails. Author’s conceptual diagram.</figcaption>
+      </figure>
+      <p>The first three gates usually cost little. The fourth is best reserved for answers where a mistake is expensive, because each additional review adds time and cost.</p>
+      <p>Confidence scores also require caution. A model that reports 95% confidence may not be right 95% of the time. The score should be tested on cases with known answers before a limit is set.</p>
+
+      <h2>4. Keeping Memory Current</h2>
+      <p>Some wrong answers were once correct. An insurer changes a rule or a price list is replaced, and the system keeps repeating the old version.</p>
+      <p>Ordinary AI memory stores a statement and repeats it on request. Self-correcting memory also stores where the statement came from and which version of the source was used. When the source changes, the statement is flagged until it is checked again. Detecting the change requires only a comparison of versions, with no AI model involved [4].</p>
+      <p>LangChain tested this approach on an AI-written wiki about software code. Outdated claims fell from 3.5% to 0.5%, and hallucinated claims from 0.7% to zero (Figure 4) [4].</p>
+      <figure class="paper__fig">
+        <img src="assets/img/articulos/demo-ia/fig4-en.webp" width="1400" height="1159" loading="lazy" alt="Bar chart: with ordinary memory 3.5% stale, 2.9% unverified and 0.7% hallucinated claims; with evidence-linked memory 0.5%, 1.7% and 0%.">
+        <figcaption><strong>Figure 4.</strong> Claims not supported by the source code, with and without evidence-linked memory. Data from LangChain [4].</figcaption>
+      </figure>
+      <p>These results are promising but not conclusive. LangChain tested its own product, and software code is a favorable case because every change is recorded. Most company policies are not tracked as closely. A reasonable first step is to give each policy one owner, one location and a version date.</p>
+
+      <h2>5. Evaluating the Components of an Agent</h2>
+      <p>A working agent depends on six components, along with a person who approves the risky steps. Figure 5 follows one text message from a patient through all of them.</p>
+      <figure class="paper__fig">
+        <img src="assets/img/articulos/demo-ia/fig5-en.webp" width="1400" height="1400" loading="lazy" alt="Diagram: the message 'I can't make Thursday' passes through framework, memory, model, protocol, human approval and tools, with observability recording every step.">
+        <figcaption><strong>Figure 5.</strong> One patient message as it passes through six components and a human approval step. Illustrative example.</figcaption>
+      </figure>
+      <p>A vendor may supply one component or all six. Table 1 lists a question that helps a buyer find out which.</p>
+      <div class="paper__table">
+        <table>
+          <caption><strong>Table 1.</strong> Questions for vendors, by component</caption>
+          <thead><tr><th>Component</th><th>Question for the vendor</th><th>Example tools</th></tr></thead>
+          <tbody>
+            <tr><td>Framework</td><td>What happens if a step fails halfway?</td><td>LangGraph, CrewAI</td></tr>
+            <tr><td>Model</td><td>Can we switch models without rebuilding?</td><td>OpenAI, Anthropic, Google Gemini</td></tr>
+            <tr><td>Memory</td><td>How do outdated facts get removed?</td><td>Pinecone, Qdrant</td></tr>
+            <tr><td>Protocol</td><td>Do you support open standards?</td><td>MCP, A2A</td></tr>
+            <tr><td>Tools</td><td>Which actions need a person’s approval?</td><td>Composio, E2B</td></tr>
+            <tr><td>Observability</td><td>Can we replay any decision step by step?</td><td>LangSmith, Langfuse</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>6. Questions to Ask Before the Demonstration</h2>
+      <p>Security, legal, cost and training concerns often arise after the demonstration, when changing course is expensive. Figure 6 shows how much earlier each one could be raised.</p>
+      <figure class="paper__fig">
+        <img src="assets/img/articulos/demo-ia/fig6-en.webp" width="1400" height="1335" loading="lazy" alt="Timeline: six questions that usually come up at the pilot or month 9 and could be asked at the idea or build stage.">
+        <figcaption><strong>Figure 6.</strong> When six questions usually arise and when they could be asked. Author’s view; not survey data.</figcaption>
+      </figure>
+      <p>Before approving an AI project, leaders should obtain written answers to six questions:</p>
+      <ol class="paper__list paper__list--num">
+        <li>Which business number should change, and what is it today?</li>
+        <li>Who owns the project the day after the demonstration?</li>
+        <li>Where does the organization’s data go, and who is responsible if the AI is wrong?</li>
+        <li>Has the system been tested on real files, including the messy ones?</li>
+        <li>What does one completed transaction cost?</li>
+        <li>Whose daily work will change, and who will train them?</li>
+      </ol>
+      <p>If two or more answers are missing, the demonstration should be postponed until they are complete.</p>
+
+      <h2>7. Limitations</h2>
+      <p>The evidence reviewed here has limits. Deloitte’s survey was conducted in August and September 2025 and relies on self-reported answers. Gartner’s figure is a forecast. The hallucination rates come from legal research tools tested in 2024 and may not apply to other fields or newer systems. The memory results come from a vendor and have not, to the author’s knowledge, been independently replicated. The framework itself has not been tested empirically.</p>
+
+      <h2>8. Conclusion</h2>
+      <p>The sources reviewed here link stalled AI projects to cost, business value, risk controls and governance, and an organization can work on all four before it builds anything. The framework asks leaders to choose the simplest suitable AI, decide in advance how errors will be handled, keep information current, know what they are buying and settle the six questions early. A useful next step would be to test whether projects that answer those questions first reach production more often.</p>
+
+      <h3>Acknowledgments</h3>
+      <p>Some ideas in this paper were prompted by public infographics from Sivasankar Natarajan, Antrixsh Gupta and others. All figures are original.</p>
+
+      <h3>References</h3>
+      <ol class="paper__refs">
+        <li>Deloitte. (2026). <em>The state of AI in the enterprise: The untapped edge</em> [Press release]. <a href="https://www.deloitte.com/us/en/about/press-room/state-of-ai-report-2026.html" target="_blank" rel="noopener">deloitte.com</a></li>
+        <li>Gartner. (2025, June 25). <em>Gartner predicts over 40% of agentic AI projects will be canceled by end of 2027</em> [Press release]. <a href="https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027" target="_blank" rel="noopener">gartner.com</a></li>
+        <li>Magesh, V., Surani, F., Dahl, M., Suzgun, M., Manning, C. D., &amp; Ho, D. E. (2025). Hallucination-free? Assessing the reliability of leading AI legal research tools. <em>Journal of Empirical Legal Studies, 22</em>, 216. <a href="https://arxiv.org/abs/2405.20362" target="_blank" rel="noopener">arxiv.org/abs/2405.20362</a></li>
+        <li>Francis, C. (2026, August 25). <em>Building self-correcting memory in OpenWiki</em>. LangChain. <a href="https://www.langchain.com/blog/self-correcting-memory-openwiki" target="_blank" rel="noopener">langchain.com</a></li>
+      </ol>
+    </article>
+
+    <aside class="reader-cta">
+      <div data-lang-pane="es">
+        <h3>¿Tu organización está en ese punto entre la demo y la producción?</h3>
+        <p>Ayudamos a elegir el tipo de IA adecuado, medir su impacto y llevarla al uso diario.</p>
+        <a class="btn btn--slate" href="index.html#contacto">Conversemos</a>
+      </div>
+      <div data-lang-pane="en" lang="en" hidden>
+        <h3>Is your organization between the demo and production?</h3>
+        <p>We help choose the right type of AI, measure its impact and bring it into everyday use.</p>
+        <a class="btn btn--slate" href="index.html#contacto">Let’s talk</a>
+      </div>
+    </aside>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html" aria-label="The Business Research Lab — inicio">
+          <img src="assets/img/logo-symbol-light.svg" alt="" width="30" height="38">
+          <span class="brand-text"><small>THE BUSINESS</small><strong>RESEARCH</strong><strong>LAB</strong></span>
+        </a>
+        <p>Convertimos los datos económicos y operativos dominicanos en decisiones. Cada cifra lleva su fuente.</p>
+      </div>
+      <div>
+        <h4>Explora</h4>
+        <ul>
+          <li><a href="index.html#servicios">Servicios</a></li>
+          <li><a href="investigacion.html">Biblioteca de investigación</a></li>
+          <li><a href="mercados.html">Inteligencia de mercado</a></li>
+          <li><a href="datos.html">Centro de datos</a></li>
+          <li><a href="index.html#membresias">Membresías</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a data-cfg-email href="#"></a></li>
+          <li data-cfg-wrap><a data-cfg-phone href="#"></a></li>
+          <li data-cfg-wrap><a data-cfg-linkedin href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><span data-cfg-location></span></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Monthly Pulse</h4>
+        <p>Recibe gratis el Monthly Pulse: el peso, las tasas y la economía dominicana, cada mes.</p>
+        <form class="js-ajax" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" data-success="¡Listo! Ya estás suscrito al Monthly Pulse.">
+          <input type="hidden" name="form-name" value="newsletter">
+          <p class="hp"><label>No llenar <input name="bot-field"></label></p>
+          <div class="newsletter">
+            <label class="hp" for="nl-email-articulo">Correo</label>
+            <input id="nl-email-articulo" type="email" name="email" placeholder="tu@empresa.com" required autocomplete="email">
+            <button class="btn btn--primary btn--sm" type="submit">Suscribirme</button>
+          </div>
+          <p class="form-status" role="status"></p>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> The Business Research Lab. Todos los derechos reservados.</span>
+      <span>RESEARCH · ANALYTICS · STRATEGY · IMPACT</span>
+    </div>
+  </div>
+</footer>
+<script src="js/config.js"></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>

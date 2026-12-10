@@ -210,12 +210,33 @@
   /* ---------- Research library ---------- */
   const lockIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>';
   const dlIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>';
+  /* ---------- Reader: idioma y protección básica ---------- */
+  const langSwitch = $("[data-lang-switch]");
+  if (langSwitch) {
+    const setLang = lang => {
+      $$("[data-lang-pane]").forEach(el => { el.hidden = el.dataset.langPane !== lang; });
+      $$("button", langSwitch).forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
+      document.documentElement.lang = lang === "en" ? "en" : "es-DO";
+      try { history.replaceState(null, "", lang === "en" ? "#en" : location.pathname); } catch (e) {}
+    };
+    langSwitch.addEventListener("click", e => { const b = e.target.closest("[data-lang]"); if (b) setLang(b.dataset.lang); });
+    const q = new URLSearchParams(location.search).get("lang");
+    if (location.hash === "#en" || q === "en") setLang("en");
+    // Solo lectura en línea: sin menú contextual sobre las figuras ni atajo de impresión.
+    document.addEventListener("contextmenu", e => { if (e.target.closest(".paper__fig")) e.preventDefault(); });
+    document.addEventListener("keydown", e => { if ((e.ctrlKey || e.metaKey) && (e.key === "p" || e.key === "s")) e.preventDefault(); });
+  }
+
   const variants = ["", "study--ink", "study--paper"];
 
   function studyCard(s, i) {
     const upcoming = isFuture(s.date);
     let price, action, chip;
-    if (s.access === "free") {
+    if (s.access === "read") {
+      chip = '<span class="chip chip--good chip--dot">Lectura libre</span>';
+      price = `<span class="price price--free">Gratis${s.languages ? ` <small>${esc(s.languages)}</small>` : ""}</span>`;
+      action = `<a class="btn btn--slate btn--sm" href="${esc(s.readUrl)}">Leer en línea</a>`;
+    } else if (s.access === "free") {
       chip = '<span class="chip chip--good chip--dot">Descarga gratis</span>';
       price = '<span class="price price--free">Gratis</span>';
       action = `<button class="btn btn--slate btn--sm" data-get="${esc(s.id)}">${dlIcon} Descargar</button>`;

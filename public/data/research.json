@@ -1,6 +1,32 @@
 {
   "studies": [
     {
+      "id": "demo-ia-a-produccion",
+      "type": "Artículo de investigación",
+      "title": "Tu demo de IA funcionó. ¿Y ahora qué? Un marco práctico para llevar la IA empresarial del piloto a producción",
+      "category": "Inteligencia artificial",
+      "date": "2026-12-10",
+      "pages": 8,
+      "author": "Rafael A. Peña Pelletier, BEc, PGDAST",
+      "summary": "Solo el 25% de las empresas ha llevado a producción el 40% o más de sus pilotos de IA. Un marco de cinco partes y seis preguntas que los líderes deben responder antes de aprobar un proyecto. Disponible en español e inglés.",
+      "access": "read",
+      "price": 0,
+      "languages": "ES · EN",
+      "readUrl": "articulo-demo-ia.html",
+      "downloadUrl": "",
+      "checkoutUrl": "",
+      "tags": [
+        "inteligencia artificial",
+        "IA agéntica",
+        "RAG",
+        "alucinaciones",
+        "gobernanza de IA",
+        "AI",
+        "agentic AI"
+      ],
+      "featured": true
+    },
+    {
       "id": "salud-inversion-residencial-gsd",
       "type": "Documento de investigación",
       "title": "Salud de la inversión residencial en el Gran Santo Domingo: precios por metro cuadrado, rentas y el costo real de comprar en planos",
