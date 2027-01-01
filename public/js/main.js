@@ -236,6 +236,10 @@
       chip = '<span class="chip chip--good chip--dot">Lectura libre</span>';
       price = `<span class="price price--free">Gratis${s.languages ? ` <small>${esc(s.languages)}</small>` : ""}</span>`;
       action = `<a class="btn btn--slate btn--sm" href="${esc(s.readUrl)}">Leer en línea</a>`;
+      if (s.downloadUrl) {
+        chip = '<span class="chip chip--good chip--dot">Lectura libre · PDF</span>';
+        action = `<span class="study__actions">${action}<a class="btn btn--ghost btn--sm" href="${esc(s.downloadUrl)}" download>${dlIcon} PDF</a></span>`;
+      }
     } else if (s.access === "free") {
       chip = '<span class="chip chip--good chip--dot">Descarga gratis</span>';
       price = '<span class="price price--free">Gratis</span>';

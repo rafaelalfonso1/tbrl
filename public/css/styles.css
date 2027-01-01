@@ -436,6 +436,35 @@ table.data th.num { text-align: right; }
 .reader-cta p { color: var(--slate-200); margin: 0 0 20px; }
 .reader-cta .btn--slate { background: var(--ivory); color: var(--slate); }
 .print-block { display: none; }
+/* Documento de investigación de lectura libre con PDF (TBRL-2027-01) */
+.reader-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+.paper__keys { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 22px; margin: 8px 0 24px; }
+.paper__key { border-top: 3px solid var(--slate); padding-top: 10px; }
+.paper__key:nth-child(3n+2) { border-color: var(--rust); }
+.paper__key:nth-child(3n) { border-color: var(--slate-200, #7FA0B0); }
+.paper__key strong { display: block; color: var(--slate); font-size: 1rem; line-height: 1.35; margin-bottom: 4px; }
+.paper__key p { font-size: .95rem; line-height: 1.55; margin: 0; color: var(--ink-2); }
+.paper__eq { display: flex; align-items: center; justify-content: center; gap: 16px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 18px; margin: 6px 0 20px; font-style: italic; overflow-x: auto; }
+.paper__eq > span:first-child { flex: 1; text-align: center; white-space: nowrap; }
+.paper__eq-n { font-style: normal; color: var(--ink-2); }
+.paper__note { font-size: .86rem; line-height: 1.5; color: var(--ink-2); margin: -14px 0 24px; }
+.paper__table--num td:not(:first-child), .paper__table--num th:not(:first-child) { text-align: right; }
+.paper__table--num td:not(:first-child) { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.paper__table td:first-child { white-space: nowrap; }
+.paper__table table { font-size: .88rem; }
+.paper__table th { font-size: .8rem; vertical-align: bottom; }
+.paper__table caption span { color: var(--ink-3, #6B7A83); }
+.paper__table .se { display: block; font-size: .76rem; color: var(--ink-3, #6B7A83); }
+.paper__refs--apa { list-style: none; padding-left: 0; }
+.paper__refs--apa li { padding-left: 22px; text-indent: -22px; }
+.paper__cite { margin-top: 40px; padding: 22px 24px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); font-size: .93rem; }
+.paper__cite p { margin: 0 0 10px; color: var(--ink-2); }
+.study__actions { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+@media (max-width: 620px) { .paper__keys { grid-template-columns: 1fr; } }
+.is-article .reader-back { display: block; width: max-content; }
+@media (min-width: 901px) { .paper__table--num { margin-inline: -48px; } }
+.paper__table--num table { font-size: .84rem; }
+
 @media (max-width: 900px) { .paper__fig { margin-inline: 0; } .lang-switch { float: none; } }
 @media (max-width: 620px) { .paper { font-size: 1rem; } .paper__fig { padding: 8px; } .paper__abstract { padding: 18px; } .reader-cta { padding: 24px; } }
 @media print {

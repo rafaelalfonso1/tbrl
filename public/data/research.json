@@ -1,6 +1,33 @@
 {
   "studies": [
     {
+      "id": "tpm-transmission",
+      "type": "Documento de investigación",
+      "title": "Transmisión de la política monetaria: de la TPM a las tasas de préstamos",
+      "category": "Política monetaria",
+      "date": "2027-01-01",
+      "pages": 24,
+      "author": "Rafael A. Peña Pelletier, BEc, PGDAST",
+      "summary": "Medimos el rezago y el traspaso entre la TPM del BCRD y las tasas activas y pasivas de la banca múltiple. A 12 meses, un punto de TPM mueve 0.75 puntos la tasa activa y 1.19 la pasiva: las alzas comprimen el margen y las bajas lo amplían.",
+      "access": "read",
+      "price": 0,
+      "languages": "ES",
+      "readUrl": "articulo-transmision-tpm.html",
+      "downloadUrl": "downloads/tbrl-transmision-politica-monetaria-ene2027.pdf",
+      "checkoutUrl": "",
+      "tags": [
+        "política monetaria",
+        "TPM",
+        "tasas de interés",
+        "traspaso",
+        "banca múltiple",
+        "margen de intermediación",
+        "Banco Central",
+        "BCRD"
+      ],
+      "featured": true
+    },
+    {
       "id": "demo-ia-a-produccion",
       "type": "Artículo de investigación",
       "title": "Tu demo de IA funcionó. ¿Y ahora qué? Un marco práctico para llevar la IA empresarial del piloto a producción",
@@ -130,24 +157,6 @@
         "tipo de cambio",
         "macroeconomía",
         "escenarios"
-      ],
-      "featured": true
-    },
-    {
-      "id": "tpm-transmission",
-      "title": "Transmisión de la política monetaria: de la TPM a las tasas de préstamos",
-      "category": "Política monetaria",
-      "date": "2026-12-15",
-      "pages": 24,
-      "summary": "Medimos el rezago y el traspaso entre los movimientos de la tasa del BCRD y las tasas activas y pasivas de la banca múltiple.",
-      "access": "paid",
-      "price": 59,
-      "downloadUrl": "",
-      "checkoutUrl": "",
-      "tags": [
-        "tasas de interés",
-        "banca",
-        "econometría"
       ],
       "featured": true
     },
