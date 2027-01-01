@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31",
+ "actualizado": "2027-01-01",
  "series": [
   {
    "id": "tipo_cambio_usd_dop_mensual",
@@ -391,6 +391,10 @@
     [
      "2026-11",
      60.2839
+    ],
+    [
+     "2026-12",
+     61.2356
     ]
    ],
    "descargas": {
